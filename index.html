@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wapole Studios</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#home"><img class="brand-logo" src="assets/wapole-studios-logo.png" alt="Wapole Studios logo"><span>WAPOLE <b>STUDIOS</b></span></a>
+  <nav>
+    <a href="#home">Home</a><a href="#services">Services</a><a href="#order">Order</a>
+    <a href="#tracking">Tracking</a><a href="#customer">Customer Account</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="menu" onclick="toggleNav()">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <div class="eyebrow">CREATIVITY • QUALITY • PERFECTION</div>
+    <h1>WAPOLE<br><span>STUDIOS</span></h1>
+    <p>Graphic design and creative services for artists, brands and creators.</p>
+    <div class="actions"><a class="btn primary" href="#order">Order a Service</a><a class="btn" href="#services">View Services</a></div>
+  </div>
+  <div class="hero-card"><div class="glow-logo">WS</div><p>Professional creative studio</p></div>
+</section>
+
+<section class="about">
+  <div><span class="eyebrow">ABOUT</span><h2>Wapole Studios</h2><p>Wapole Studios provides creative graphic design services focused on professional visuals for music, brands, promotions and digital platforms.</p></div>
+  <div class="founder"><small>FOUNDER</small><h3>Fadhili Jackson Pole</h3><p>Known as <strong>Rayon Khan</strong></p><a href="https://www.instagram.com/its_rayonkhan" target="_blank">@its_rayonkhan ↗</a></div>
+</section>
+
+<section id="services"><div class="section-head"><span class="eyebrow">SERVICES</span><h2>Choose what you need</h2><p>You can select more than one service.</p></div><div id="serviceGrid" class="grid"></div></section>
+
+<section id="order" class="order-section">
+<div class="section-head"><span class="eyebrow">ORDER</span><h2>Place your order</h2></div>
+<form id="orderForm" enctype="multipart/form-data">
+<div class="form-grid">
+<label>First name<input name="firstName" required></label>
+<label>Last name<input name="lastName" required></label>
+<label>Phone number<input name="phone" type="tel" required placeholder="+255..."></label>
+<label>Email<input name="email" type="email" required></label>
+</div>
+<h3>Select services</h3><div id="serviceChecks" class="checks"></div>
+<div class="total">TOTAL <strong id="total">TZS 0</strong></div>
+<div class="form-grid">
+<label>Audio file <span>Optional</span><input name="audio" type="file" accept="audio/*"></label>
+<label>Reference photos/videos <span>Optional</span><input name="references" type="file" accept="image/*,video/*" multiple></label>
+</div>
+<label>Description<textarea name="description" rows="4" placeholder="Describe what you want..."></textarea></label>
+<div id="lyricsBox" class="conditional hidden"><label>Lyrics<textarea name="lyrics" rows="8" placeholder="Paste your lyrics here..."></textarea></label></div>
+
+<div class="payment-box">
+<h3>Payment</h3><p><strong>LIPA NAMBA: 170137394</strong><br>MIXX BY YAS<br>JINA: <strong>FADHILI JACKSON POLE</strong></p>
+<div class="form-grid"><label>Transaction reference<input name="paymentReference" placeholder="e.g. ABC123456" required></label><label>Name used for payment<input name="paymentName" required></label></div>
+<p class="note">After paying, enter the transaction reference above, then submit your order.</p>
+</div>
+<button class="btn primary full" type="submit">Submit Order</button>
+<div id="orderResult" class="result"></div>
+</form>
+</section>
+
+<section id="tracking"><div class="section-head"><span class="eyebrow">ORDER TRACKING</span><h2>Track your order</h2><p>Use your Order Number, phone and email.</p></div>
+<form id="accessForm" class="access-form"><input name="orderNumber" placeholder="WA001" required><input name="phone" placeholder="Phone number" required><input name="email" type="email" placeholder="Email" required><button class="btn primary">Track Order</button></form>
+<div id="customerResult"></div>
+</section>
+
+<section id="customer" class="customer"><div class="section-head"><span class="eyebrow">CUSTOMER ACCOUNT</span><h2>Your private orders</h2><p>No registration or password. Verify using your order details.</p></div><p>Use the tracking form above to access your private customer account. Only matching Order Number + phone + email can reveal the order.</p></section>
+
+<section id="contact" class="contact"><div><span class="eyebrow">CONTACT</span><h2>Let's create something great.</h2><p>Call: <a href="tel:+255674998457">+255 674 998 457</a><br>Email: <a href="mailto:Bookingwapole@gmail.com">Bookingwapole@gmail.com</a><br>Location: Kahama, Tanzania</p></div><div class="contact-actions"><a class="btn primary" href="https://wa.me/255674998457" target="_blank">Check me on WhatsApp</a><a class="btn" href="https://www.instagram.com/wapolestudios" target="_blank">Instagram @wapolestudios</a></div></section>
+</main>
+<footer>© <span id="year"></span> Wapole Studios. All rights reserved. <a href="/admin.html">Admin</a></footer>
+<script src="app.js"></script>
+</body></html>
